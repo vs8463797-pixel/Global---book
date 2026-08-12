@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Book Publications - Writing Projects</title>
+    
+    <!-- Snap Pixel Code -->
+    <script type='text/javascript'>
+    (function(e,t,n){if(e.snaptr)return;var a=e.snaptr=function()
+    {a.handleRequest?a.handleRequest.apply(a,arguments):a.queue.push(arguments)};
+    a.queue=[];var s='script';r=t.createElement(s);r.async=!0;
+    r.src=n;var u=t.getElementsByTagName(s)[0];
+    u.parentNode.insertBefore(r,u);})(window,document,
+    'https://sc-static.net/scevent.min.js');
+
+    snaptr('init', 'd7648549-969f-4f71-96d6-7c676bb5fe0d', {});
+    snaptr('track', 'PAGE_VIEW');
+    </script>
+    <!-- End Snap Pixel Code -->
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background: #f4f6f9; color: #333; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 20px; }
+        .container { background: #ffffff; max-width: 480px; width: 100%; padding: 30px 20px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); text-align: center; }
+        .company-name { font-size: 14px; color: #0088cc; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; font-weight: 700; }
+        h1 { font-size: 22px; color: #111; margin-bottom: 4px; }
+        .subtitle { font-size: 13px; color: #666; margin-bottom: 20px; }
+        .info-box { background: #e3f2fd; border: 1px solid #bbdefb; border-radius: 8px; padding: 15px; margin: 15px 0; text-align: left; }
+        .info-title { font-size: 14px; color: #0d47a1; font-weight: bold; margin-bottom: 5px; }
+        .features-list { text-align: left; margin: 15px 0; padding-left: 5px; }
+        .features-list li { list-style: none; font-size: 13px; margin-bottom: 8px; color: #444; }
+        .form-section { margin-top: 20px; text-align: left; background: #fafafa; padding: 15px; border-radius: 10px; border: 1px solid #eee; }
+        .form-group { margin-bottom: 12px; }
+        .form-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #444; }
+        .form-group input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; }
+        .cta-btn, .tg-btn { display: block; width: 100%; background: #0088cc; color: white; border: none; cursor: pointer; padding: 14px; font-size: 16px; font-weight: bold; border-radius: 6px; text-decoration: none; box-shadow: 0 4px 10px rgba(0, 136, 204, 0.3); text-align: center; }
+        .tg-btn { background: #0088cc; margin-top: 15px; }
+        .legal-links { margin-top: 15px; font-size: 11px; color: #666; }
+        .legal-links a { color: #0088cc; text-decoration: none; margin: 0 5px; }
+        .contact-info { font-size: 12px; color: #444; margin-top: 10px; background: #f1f3f5; padding: 8px; border-radius: 6px; }
+        .footer-text { font-size: 11px; color: #999; margin-top: 8px; }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="mainContainer">
+        <div class="company-name">Global Book Publications</div>
+        <h1>Freelance Content Writing</h1>
+        <p class="subtitle">Professional Publishing & Document Formatting Projects</p>
+        
+        <div class="info-box">
+            <div class="info-title">📋 Project Overview:</div>
+            <p style="font-size: 13px; color: #333;">We offer verified freelance transcription and manuscript formatting assignments for eligible writers.</p>
+        </div>
+
+        <ul class="features-list">
+            <li>✍️ Quality-based evaluation process.</li>
+            <li>🏠 Remote project execution support.</li>
+            <li>⏰ Transparent delivery schedules.</li>
+            <li>🚀 Standardized review guidelines.</li>
+        </ul>
+
+        <div class="form-section">
+            <form id="applyForm" action="https://formspree.io/f/mwlebpwd" method="POST" onsubmit="handleFormSubmit(event)">
+                <div class="form-group">
+                    <label>Full Name:</label>
+                    <input type="text" name="name" id="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label>WhatsApp Number:</label>
+                    <input type="tel" name="whatsapp" id="whatsapp" placeholder="Enter 10-digit mobile number" required>
+                </div>
+                <button type="submit" class="cta-btn">SUBMIT APPLICATION 🚀</button>
+            </form>
+        </div>
+
+        <div class="legal-links">
+            <a href="#" onclick="alert('Privacy Policy: We protect your data and use it solely for communication regarding this project.'); return false;">Privacy Policy</a> | 
+            <a href="#" onclick="alert('Terms: Approval is subject to skill assessment and project availability.'); return false;">Terms of Service</a>
+        </div>
+
+        <div class="contact-info">
+            📞 Support Helpline: <strong>8233383131</strong>
+        </div>
+
+        <div class="footer-text">© 2026 Global Book Publications. All rights reserved.</div>
+    </div>
+
+    <script>
+        async function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            const data = new FormData(form);
+
+            // Snapchat Pixel Lead tracking
+            snaptr('track', 'SIGN_UP');
+
+            const userName = document.getElementById("name").value;
+
+            try {
+                await fetch(form.action, {
+                    method: form.method,
+                    body: data,
+                    headers: { 'Accept': 'json' }
+                });
+            } catch (error) {
+                console.log("Error submitting form");
+            }
+
+            const container = document.getElementById("mainContainer");
+            container.innerHTML = `
+                <div style="padding: 20px 10px;">
+                    <h2 style="color: #2e7d32; font-size: 22px; margin-bottom: 15px;">APPLICATION RECEIVED! 🎉</h2>
+                    <p style="font-size: 14px; color: #333; line-height: 1.5; margin-bottom: 15px;">
+                        Thank you, <b>${userName}</b>. Your details have been recorded successfully.
+                    </p>
+                    <p style="font-size: 13px; color: #555; margin-bottom: 10px;">
+                        Ab aage ke updates aur project details ke liye hamare official Telegram channel ko join karein:
+                    </p>
+                    <a href="https://t.me/+iH1519R_s3sxMjk1" target="_blank" class="tg-btn">
+                        JOIN TELEGRAM CHANNEL 🚀
+                    </a>
+                    <div style="font-size: 12px; color: #444; background: #f1f3f5; padding: 10px; border-radius: 6px; margin-top: 15px;">
+                        📞 Helpline: <strong>8233383131</strong>
+                    </div>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>
